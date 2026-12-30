@@ -1,0 +1,27 @@
+/* Ảnh trong card: cao 180px, cắt cho vừa khung */
+.card-img-top { height: 180px; object-fit: cover; }
+
+/* Ảnh banner chạy ngang hết màn hình */
+.slider-img { width: 100%; height: 400px; object-fit: cover; }
+
+/* Màu nâu cho thanh menu */
+.nau { background-color: brown; }
+
+/* Giá tiền */
+.gia { color: brown; font-weight: bold; }
+
+/* Chân trang */
+footer { background-color: #222; color: white; }
+footer a { color: #ccc; text-decoration: none; }
+footer a:hover { color: gold; }
+
+/* Khung logo: tròn, có viền trắng */
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-right: 10px;
+}
+

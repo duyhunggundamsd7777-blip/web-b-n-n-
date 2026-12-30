@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thực đơn - Duy Hưng</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- THANH MENU -->
+  <nav class="navbar navbar-expand-lg navbar-dark nau sticky-top">
+    <div class="container">
+       <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <img src="img/human/logo1.jpg" alt="Logo Duy Hưng" class="logo">
+      Duy Hưng
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Thực đơn</a></li>
+          <li class="nav-item"><a class="nav-link" href="lienket.html">Liên kết</a></li>
+          <li class="nav-item"><a class="nav-link" href="tuyendung.html">Tuyển dụng</a></li>
+          <li class="nav-item"><a class="nav-link" href="datmon.html">Đặt Món</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#saleModal">Mã giảm giá</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="bg-light border-bottom py-4">
+    <div class="container"><h1 class="fw-bold">Thực đơn</h1><p class="mb-0">24 món, giá từ 12.000đ.</p></div>
+  </div>
+
+  <div class="container my-5">
+    <h2 class="fw-bold mb-4">Món chính</h2>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/com.jpg" class="card-img-top" alt="Cơm sườn" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Cơm sườn</h5><p class="card-text">Sườn nướng mật ong, bì, chả trứng.</p><p class="gia">35.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/bun.jpg" class="card-img-top" alt="Bún riêu" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Bún riêu</h5><p class="card-text">Có thể không bỏ mắm tôm.</p><p class="gia">32.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/banh canh.jpg" class="card-img-top" alt="Bánh canh" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Bánh canh</h5><p class="card-text">Có thể không ăn hành hoặc ớt.</p><p class="gia">30.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/bot loc.jpg" class="card-img-top" alt="Bánh bột lọc" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Bánh bột lọc</h5><p class="card-text">Nhân tôm thịt, chấm nước mắm.</p><p class="gia">25.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/beo.jpg" class="card-img-top" alt="Bánh bèo" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Bánh bèo</h5><p class="card-text">Bánh bèo mềm, rắc tôm cháy.</p><p class="gia">25.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/pho bo.jpg" class="card-img-top" alt="Phở bò tái" onerror="this.src='img/food/bun.jpg'"><div class="card-body"><h5 class="card-title">Phở bò tái</h5><p class="card-text">Nước dùng hầm xương, bò mềm.</p><p class="gia">40.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/bunbo.jpg" class="card-img-top" alt="Bún bò Huế" onerror="this.src='img/food/bun.jpg'"><div class="card-body"><h5 class="card-title">Bún bò Huế</h5><p class="card-text">Đậm vị sả ruốc, kèm chả cua.</p><p class="gia">42.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/comga.jpg" class="card-img-top" alt="Cơm gà xối mỡ" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Cơm gà xối mỡ</h5><p class="card-text">Đùi gà chiên giòn, cơm chiên tỏi.</p><p class="gia">38.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/hutieu.jpg" class="card-img-top" alt="Hủ tiếu Nam Vang" onerror="this.src='img/food/banh canh.jpg'"><div class="card-body"><h5 class="card-title">Hủ tiếu Nam Vang</h5><p class="card-text">Tôm, thịt bằm, trứng cút.</p><p class="gia">36.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/banhmi.jpg" class="card-img-top" alt="Bánh mì thập cẩm" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Bánh mì thập cẩm</h5><p class="card-text">Vỏ giòn, pate, chả lụa.</p><p class="gia">20.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/indomi.jpg" class="card-img-top" alt="Mì Indomiii🍜" onerror="this.src='img/food/indomi.jpg'"><div class="card-body"><h5 class="card-title">Mì Indomiii🍜</h5><p class="card-text">Trứng ,Thịt bò,Cà chua ,Xà lách.</p><p class="gia">30.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+    </div>
+
+    <h2 class="fw-bold mt-5 mb-4">Đồ uống</h2>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/côcc.jpg" class="card-img-top" alt="Nước dừa tươi" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Nước dừa tươi</h5><p class="card-text">Có thể thêm đá.</p><p class="gia">18.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/ting.jpg" class="card-img-top" alt="Sting dâu" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Sting dâu</h5><p class="card-text">Thêm đá +2k.</p><p class="gia">12.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/trasua.jpg" class="card-img-top" alt="Trà sữa trân châu" onerror="this.src='img/food/côcc.jpg'"><div class="card-body"><h5 class="card-title">Trà sữa trân châu</h5><p class="card-text">Hồng trà, trân châu đường đen.</p><p class="gia">25.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/tradao.jpg" class="card-img-top" alt="Trà đào cam sả" onerror="this.src='img/food/ting.jpg'"><div class="card-body"><h5 class="card-title">Trà đào cam sả</h5><p class="card-text">Thơm sả, cam và đào giòn.</p><p class="gia">24.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/caphe11.jpg" class="card-img-top" alt="Cà phê sữa đá" onerror="this.src='img/food/côcc.jpg'"><div class="card-body"><h5 class="card-title">Cà phê sữa đá</h5><p class="card-text">Cà phê phin với sữa đặc.</p><p class="gia">18.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/sua.jpg" class="card-img-top" alt="Sữa bò" onerror="this.src='img/food/ting.jpg'"><div class="card-body"><h5 class="card-title">Sữa bò</h5><p class="card-text">Sữa bò tươi, uống lạnh hoặc ấm.</p><p class="gia">22.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/mattcha.jpg" class="card-img-top" alt="Matcha đá xay" onerror="this.src='img/food/côcc.jpg'"><div class="card-body"><h5 class="card-title">Matcha đá xay</h5><p class="card-text">Trà xanh xay với sữa và kem.</p><p class="gia">29.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+    <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/yeh.jpg" class="card-img-top" alt="Trà Nam Mỹ" onerror="this.src='img/food/yeh.jpg'"><div class="card-body"><h5 class="card-title">Yerba Mate</h5><p class="card-text">Trà xanh Nam Mỹ.</p><p class="gia">45.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+    </div>
+
+    <h2 class="fw-bold mt-5 mb-4">Ăn vặt &amp; tráng miệng</h2>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/dau hu.jpg" class="card-img-top" alt="Đậu phủ nóng" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Đậu phủ nóng</h5><p class="card-text">Chan nước đường gừng hoặc nước cốt dừa.</p><p class="gia">15.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/chocolate.jpg" class="card-img-top" alt="Chocolate" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Chocolate</h5><p class="card-text">Sô-cô-la ngọt dịu.</p><p class="gia">20.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/gummy.jpg" class="card-img-top" alt="Kẹo dẻo Gummy" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Kẹo dẻo Gummy</h5><p class="card-text">Kẹo dẻo trái cây chua ngọt.</p><p class="gia">15.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/fish.jpg" class="card-img-top" alt="Bánh cá Taiyaki" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Bánh cá Taiyaki</h5><p class="card-text">Nhân đậu đỏ rất ngọt.</p><p class="gia">18.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/caramel.jpg" class="card-img-top" alt="Caramel Candy" onerror="this.src='img/food/com.jpg'"><div class="card-body"><h5 class="card-title">Caramel Candy</h5><p class="card-text">Kẹo bơ đường caramel.</p><p class="gia">16.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/flan.jpg" class="card-img-top" alt="Bánh flan" onerror="this.src='img/food/putđing.jpg'"><div class="card-body"><h5 class="card-title">Bánh flan</h5><p class="card-text">Mềm mịn, béo thơm.</p><p class="gia">14.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/khoaitay.jpg" class="card-img-top" alt="Khoai tây lắc phô mai" onerror="this.src='img/food/fish.jpg'"><div class="card-body"><h5 class="card-title">Khoai tây lắc phô mai</h5><p class="card-text">Chiên giòn, phủ bột phô mai.</p><p class="gia">15.000đ</p><a href="datmon.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+    </div>
+  </div>
+
+  <!-- CHÂN TRANG -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4"><h5>Duy Hưng</h5><p>Món ngon mỗi ngày tại TP. Hồ Chí Minh.</p></div>
+        <div class="col-md-4"><h5>Danh mục</h5><a href="index.html">Trang chủ</a><br><a href="menu.html">Thực đơn</a><br><a href="lienket.html">Liên kết</a></div>
+        <div class="col-md-4"><h5>Liên hệ</h5><p>TP. Hồ Chí Minh<br>0123.456.789<br>duyhunggundamsd7777@gmail.com</p></div>
+      </div>
+      <p class="text-center mb-0 mt-3">© 2026 Duy Hưng. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- HỘP MÃ GIẢM GIÁ -->
+
+  <div class="modal fade" id="saleModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+        <div class="modal-header"><h5 class="modal-title w-100">Chúc mừng!</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body"><p>Giảm ngay <strong>20%</strong> cho tổng hóa đơn.</p><p>Nhập mã: <strong class="text-danger">M7VOD11</strong></p></div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

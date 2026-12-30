@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duy Hưng - Trang chủ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- THANH MENU -->
+  <nav class="navbar navbar-expand-lg navbar-dark nau sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <img src="img/human/logo1.jpg" alt="Logo Duy Hưng" class="logo">
+      Duy Hưng
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Thực đơn</a></li>
+          <li class="nav-item"><a class="nav-link" href="lienket.html">Liên kết</a></li>
+          <li class="nav-item"><a class="nav-link" href="tuyendung.html">Tuyển dụng</a></li>
+          <li class="nav-item"><a class="nav-link" href="datmon.html">Đặt Món</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#saleModal">Mã giảm giá</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BANNER (không nằm trong container nên tràn hết màn hình) -->
+  <div id="banner" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/food/dream.jpg" class="d-block slider-img" alt="Banner 1">
+      </div>
+      <div class="carousel-item"><img src="img/food/gakaka.jpg" class="d-block slider-img" alt="Banner 2"></div>
+      <div class="carousel-item"><img src="img/food/police.jpg" class="d-block slider-img" alt="Banner 3"></div>
+      <div class="carousel-item"><img src="img/food/kajun.jpg" class="d-block slider-img" alt="Banner 4"></div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#banner" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#banner" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+  </div>
+
+  <!-- MÓN NỔI BẬT -->
+  <div class="container my-5">
+    <h2 class="fw-bold mb-4">Món nổi bật</h2>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/com.jpg" class="card-img-top" alt="Cơm sườn"><div class="card-body"><h5 class="card-title">Cơm sườn</h5><p class="card-text">Sườn nướng mật ong, bì, chả trứng.</p><p class="gia">35.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/bun.jpg" class="card-img-top" alt="Bún riêu"><div class="card-body"><h5 class="card-title">Bún riêu</h5><p class="card-text">Có thể không bỏ mắm tôm.</p><p class="gia">32.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/banh canh.jpg" class="card-img-top" alt="Bánh canh"><div class="card-body"><h5 class="card-title">Bánh canh</h5><p class="card-text">Có thể không ăn hành hoặc ớt.</p><p class="gia">30.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/beo.jpg" class="card-img-top" alt="Bánh bèo"><div class="card-body"><h5 class="card-title">Bánh bèo</h5><p class="card-text">Bánh bèo mềm, rắc tôm cháy.</p><p class="gia">25.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/côcc.jpg" class="card-img-top" alt="Nước dừa"><div class="card-body"><h5 class="card-title">Nước dừa</h5><p class="card-text">Có thể thêm đá.</p><p class="gia">18.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/ting.jpg" class="card-img-top" alt="Sting"><div class="card-body"><h5 class="card-title">Sting</h5><p class="card-text">Thêm đá +2k.</p><p class="gia">12.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/dau hu.jpg" class="card-img-top" alt="Đậu phủ"><div class="card-body"><h5 class="card-title">Đậu phủ</h5><p class="card-text">Có thể bỏ gừng hoặc nước cốt dừa.</p><p class="gia">15.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100"><img src="img/food/fish.jpg" class="card-img-top" alt="Bánh cá"><div class="card-body"><h5 class="card-title">Bánh cá</h5><p class="card-text">Nhân đậu đỏ rất ngọt.</p><p class="gia">18.000đ</p><a href="menu.html" class="btn btn-danger w-100">Đặt món</a></div></div></div>
+    </div>
+    <div class="text-center mt-4"><a href="menu.html" class="btn btn-outline-danger">Xem đủ 24 món</a></div>
+  </div>
+  <!-- 3 ĐIỂM NỔI BẬT -->
+  <div class="container my-5">
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <h4 class="fw-bold">Nguyên liệu tươi</h4>
+        <p>Nguyên liệu được chọn kỹ và nấu mới mỗi ngày.</p>
+      </div>
+      <div class="col-md-4">
+        <h4 class="fw-bold">Giá dễ chịu</h4>
+        <p>Giá từ 12.000đ, too cheap.</p>
+      </div>
+      <div class="col-md-4">
+        <h4 class="fw-bold">Giao hàng tận nơi</h4>
+        <p>Đặt món online, quán gọi xác nhận và giao tới nhà.</p>
+      </div>
+    </div>
+  </div>
+  <!-- CHÂN TRANG -->
+  <footer class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4"><h5>Duy Hưng</h5><p>Món ngon mỗi ngày tại TP. Hồ Chí Minh.</p></div>
+        <div class="col-md-4"><h5>Danh mục</h5><a href="index.html">Trang chủ</a><br><a href="menu.html">Thực đơn</a><br><a href="lienket.html">Liên kết</a></div>
+        <div class="col-md-4"><h5>Liên hệ</h5><p>TP. Hồ Chí Minh<br>0123.456.789<br>duyhunggundamsd7777@gmail.com</p></div>
+      </div>
+      <p class="text-center mb-0 mt-3">© 2026 Duy Hưng. All rights reserved.</p>
+        <!-- modal -->
+  <div class="text-center my-3">
+    <button
+      class="btn btn-warning fw-bold"
+      data-bs-toggle="modal"
+      data-bs-target="#saleModal"
+    >
+      Nhận mã giảm giá
+    </button>
+  </div>
+  <div class="modal fade" id="saleModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+        <div
+          class="modal-header bg-dark text-warning justify-content-center position-relative"
+        >
+          <h5 class="modal-title fw-bold">🎉 Chúc Mừng 🎉</h5>
+          <button
+            type="button"
+            class="btn-close btn-close-white position-absolute end-0 me-3"
+            data-bs-dismiss="modal"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-1">
+            Giảm ngay <strong>20%</strong> cho tổng hóa đơn của bạn !
+          </p>
+          <p class="mb-0">
+            Nhập mã: <strong class="text-danger">M7VOD11</strong> khi thanh
+            toán.
+          </p>
+        </div>
+        <div
+          class="modal-footer bg-dark text-white py-2 justify-content-center"
+        >
+          <small> <kbd>Áp dụng Cho đơn hàng hôm nay!</kbd> </small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- modal -->
+       <!-- BẢN ĐỒ GOOGLE MAP -->
+       <div class="row mt-4">
+        <div class="col-12">
+          <h5>Địa chỉ quán</h5>
+          <iframe
+            src="https://maps.google.com/maps?q=Ho+Chi+Minh+City&output=embed"
+            width="100%" height="250" style="border:0;"
+            allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- HỘP MÃ GIẢM GIÁ -->
+  <div class="modal fade" id="saleModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+        <div class="modal-header"><h5 class="modal-title w-100">Chúc mừng!</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body"><p>Giảm ngay <strong>20%</strong> cho tổng hóa đơn.</p><p>Nhập mã: <strong class="text-danger">M7VOD11</strong></p></div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
